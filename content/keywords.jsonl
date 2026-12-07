@@ -1426,7 +1426,7 @@
 {"phrase":"can you extract pages from a pdf on iphone","lang":"en","source":"google-suggest","intent":"informational","firstSeen":"2026-08-15","status":"new"}
 {"phrase":"how do you extract pages from a pdf in adobe","lang":"en","source":"google-suggest","intent":"how-to","firstSeen":"2026-08-15","status":"new"}
 {"phrase":"extract pages from pdf using adobe acrobat","lang":"en","source":"duckduckgo","intent":"informational","firstSeen":"2026-08-15","status":"new"}
-{"phrase":"extract images in pdf without affecting the resolution","lang":"en","source":"superuser","intent":"privacy","firstSeen":"2026-08-15","status":"new"}
+{"phrase":"extract images in pdf without affecting the resolution","lang":"en","source":"superuser","intent":"privacy","firstSeen":"2026-08-15","status":"published","slug":"extract-images-in-pdf-without-affecting-the-resolution","publishedAt":"2026-12-07"}
 {"phrase":"extract first page from multiple pdfs","lang":"en","source":"superuser","intent":"informational","firstSeen":"2026-08-15","status":"new"}
 {"phrase":"how to extract all pages of one big pdf file","lang":"en","source":"superuser","intent":"how-to","firstSeen":"2026-08-15","status":"new"}
 {"phrase":"how to replaces images of text in pdfs with formatted text using ocr","lang":"en","source":"superuser","intent":"how-to","firstSeen":"2026-08-15","status":"new"}
@@ -2482,3 +2482,23 @@
 {"phrase":"zmniejsz rozmiar pliku pdf i love pdf","lang":"pl","source":"google-suggest","intent":"informational","firstSeen":"2026-11-30","status":"new"}
 {"phrase":"ocr pdf files","lang":"pl","source":"google-suggest","intent":"informational","firstSeen":"2026-11-30","status":"new"}
 {"phrase":".net pdf ocr","lang":"pl","source":"google-suggest","intent":"informational","firstSeen":"2026-11-30","status":"new"}
+{"phrase":"compress pdf desired size","lang":"en","source":"google-suggest","intent":"informational","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"compress pdf even more","lang":"en","source":"google-suggest","intent":"informational","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"reduce pdf file size less than 100kb online","lang":"en","source":"google-suggest","intent":"tool","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"reduce pdf file size to 2mb free","lang":"en","source":"google-suggest","intent":"tool","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"merge pdf exe","lang":"en","source":"google-suggest","intent":"informational","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"merge pdf into 1","lang":"en","source":"google-suggest","intent":"informational","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"merge pdf jadi 1 halaman","lang":"en","source":"google-suggest","intent":"informational","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"merge pdf less than 100kb","lang":"en","source":"google-suggest","intent":"informational","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"merge pdf pdf2go","lang":"en","source":"google-suggest","intent":"informational","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"merge pdf rajasthan teacher","lang":"en","source":"google-suggest","intent":"informational","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"merge pdf to 200kb","lang":"en","source":"google-suggest","intent":"informational","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"combine pdf files with microsoft edge","lang":"en","source":"google-suggest","intent":"informational","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"split pdf custom pages","lang":"en","source":"google-suggest","intent":"informational","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"split pdf documents for free","lang":"en","source":"google-suggest","intent":"tool","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"split pdf docs","lang":"en","source":"google-suggest","intent":"informational","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"split pdf documents i love pdf","lang":"en","source":"google-suggest","intent":"informational","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"split pdf one by one page","lang":"en","source":"google-suggest","intent":"informational","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"ocr pdf application","lang":"en","source":"google-suggest","intent":"informational","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"ocr pdf in preview","lang":"en","source":"google-suggest","intent":"informational","firstSeen":"2026-12-07","status":"new"}
+{"phrase":"ocr pdf german","lang":"pl","source":"google-suggest","intent":"informational","firstSeen":"2026-12-07","status":"new"}
